@@ -1,0 +1,36 @@
+gare,lon,lat,source,remarque
+Nanterre La Folie,2.2270,48.8983,GTFS IDFM (gare RER E),
+Petit Colombes,2.2277,48.9139,géocodeur Géoplateforme (lieu-dit),
+La Garenne-Colombes,2.2374,48.9098,GTFS IDFM (gare Transilien L),
+Colombes-Hôpital Louis Mourier,2.2359,48.9247,géocodeur Géoplateforme (hôpital),
+Pont de Bezons,2.2183,48.9232,GTFS IDFM (station T2),
+Houilles-Carrières,2.1854,48.9197,GTFS IDFM (gare RER A),
+Sartrouville-Plateau,2.1967,48.9457,géocodeur Géoplateforme (lieu-dit le Plateau),
+Argenteuil-Champioux,2.2228,48.9409,géocodeur Géoplateforme (lieu-dit),
+Argenteuil-Site Dassault,2.2449,48.9378,estimation manuelle,usine Dassault Aviation (quai Marcel Dassault)
+Centre hospitalier d'Argenteuil,2.2378,48.9443,géocodeur Géoplateforme (hôpital Victor Dupouy),
+Val d'Argenteuil,2.2317,48.9505,GTFS IDFM (gare Transilien J),
+Gare d'Argenteuil,2.2568,48.9470,GTFS IDFM (gare Transilien J),
+Argenteuil-Pavillons,2.2500,48.9650,estimation manuelle,lieu non identifié : placé entre Val d'Argenteuil et Ermont-Eaubonne
+Joliot-Curie,2.2865,48.9575,géocodeur Géoplateforme (rue),
+Épinay RER,2.3016,48.9547,GTFS IDFM (gare RER C / T11),
+Ermont-Eaubonne,2.2708,48.9804,GTFS IDFM (gare RER C),
+Saint-Gratien,2.2862,48.9635,GTFS IDFM (gare Transilien H),
+Hippodrome Soisy-Enghien,2.2882,48.9834,géocodeur Géoplateforme (hippodrome),
+Montmorency,2.3206,48.9926,géocodeur Géoplateforme (centre-ville),
+La Barre-Ormesson,2.3173,48.9670,GTFS IDFM (gare Transilien H),
+Deuil-Montmagny,2.3375,48.9754,GTFS IDFM (gare Transilien H),
+Butte Pinson,2.3574,48.9717,géocodeur Géoplateforme (rue),
+Sarcelles-Les Cholettes,2.3725,48.9805,géocodeur Géoplateforme (lieu-dit),
+Sarcelles-Saint-Brice,2.3695,48.9955,GTFS IDFM (gare Transilien H),
+Garges-Sarcelles,2.3904,48.9766,GTFS IDFM (gare RER D),
+Villiers-le-Bel Monseigneur,2.3880,48.9995,estimation manuelle,quartier Derrière-les-Murs-de-Monseigneur
+Villiers-le-Bel-Gonesse-Arnouville,2.4168,48.9943,GTFS IDFM (gare RER D),
+Garges-lès-Gonesse Centre,2.4111,48.9692,géocodeur Géoplateforme (centre-ville),
+Garges Saint-Blin,2.4180,48.9730,estimation manuelle,lieu non identifié : est de Garges
+Gonesse Centre,2.4561,48.9884,géocodeur Géoplateforme (centre-ville),
+Gonesse,2.4880,48.9780,estimation manuelle,gare L17 Triangle de Gonesse
+Goussainville,2.4626,49.0239,GTFS IDFM (gare RER D),
+Agoralim,2.4900,49.0330,estimation manuelle,projet Agoralim (Goussainville / Le Thillay)
+Plateforme logistique,2.5250,49.0180,estimation manuelle,zone de fret de Roissy
+Aéroport CDG,2.5699,49.0039,GTFS IDFM (Aéroport CDG Terminal 2),
